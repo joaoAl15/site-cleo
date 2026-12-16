@@ -16,10 +16,11 @@
   /* Menu de serviços: [nome, preço]. Use null para "sob avaliação". */
   var MENU = [
     { t: "Epilação na cera", i: [
-      ["Buço", 20], ["Queixo", 16], ["Nariz", 25], ["Rosto", 70],
-      ["Axilas", 40], ["Braços completos", 56], ["Seios", 25], ["Entre seios", 16],
+      ["Buço", 30], ["Queixo", 16], ["Nariz", 25], ["Rosto", 60],
+      ["Axilas", 40], ["Braços completos", 56], ["Seios", 35], ["Entre seios", 16],
       ["Barriga", 42], ["Faixa", 15], ["Costas", 60], ["Virilha completa", 80],
-      ["Lateral anal", 32], ["Nádegas", 45], ["Coxa", 58], ["Meia perna", 55], ["Pé", 25]
+      ["Lateral anal", 32], ["Nádegas", 45], ["Coxa", 58], ["Meia perna", 55],
+      ["Perna completa", 75], ["Pé", 20]
     ]},
     { t: "Sobrancelhas", i: [["Design personalizado", 60], ["Design personalizado + henna", 80]] },
     { t: "Clareamento", i: [["Clareamento corporal", null]] }
