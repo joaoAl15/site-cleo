@@ -46,7 +46,7 @@
   "image": ["https://cleurodrigues.tokanu.com.br/img/capa-compartilhamento.jpg", "https://cleurodrigues.tokanu.com.br/img/cleu-retrato.jpg"],
   "logo": "https://cleurodrigues.tokanu.com.br/img/logo-cr.png",
   "telephone": "+55-62-98605-6805",
-  "address": {"@type": "PostalAddress", "streetAddress": "[ENDEREÇO COMPLETO]", "addressLocality": "Hidrolândia", "addressRegion": "GO", "addressCountry": "BR"},
+  "address": {"@type": "PostalAddress", "addressLocality": "Hidrolândia", "addressRegion": "GO", "addressCountry": "BR"},
   "areaServed": "Hidrolândia – GO",
   "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "09:00", "closes": "18:00"}],
   "priceRange": "R$ 15 – R$ 80",
@@ -294,7 +294,7 @@
 
 <!-- ============ DEPOIMENTOS ============ -->
 <!-- PENDENTE: substituir pelos depoimentos reais (Google, Instagram ou WhatsApp, com autorização) -->
-<section class="voices" aria-labelledby="dep-t">
+<section class="voices" aria-labelledby="dep-t" hidden style="display:none"><!-- ESCONDIDA até a Cleu mandar depoimentos reais: tire o hidden e o style para mostrar -->
   <div class="wrap">
     <div class="sec-head">
       <p class="kicker rv"><span>05</span> Clientes</p>
@@ -317,7 +317,7 @@
 <section class="ritual wm left" aria-labelledby="rit-t">
   <div class="wrap">
     <div class="sec-head">
-      <p class="kicker rv"><span>06</span> Como reservar</p>
+      <p class="kicker rv"><span>05</span> Como reservar</p>
       <h2 id="rit-t" class="rv d1">Do menu à cadeira <em>em três passos.</em></h2>
     </div>
     <ol class="steps">
@@ -333,7 +333,7 @@
   <div class="wrap">
     <div class="sec-head split">
       <div>
-        <p class="kicker rv"><span>07</span> Valores</p>
+        <p class="kicker rv"><span>06</span> Valores</p>
         <h2 id="menu-t" class="rv d1">Menu de <em>serviços.</em></h2>
       </div>
       <p class="sec-lead rv d2">Selecione o que deseja fazer. O total é somado na hora e vai junto na mensagem de reserva.</p>
@@ -352,19 +352,19 @@
 <section class="faq wm" id="duvidas" aria-labelledby="faq-t">
   <div class="wrap faq-grid">
     <div class="sec-head">
-      <p class="kicker rv"><span>08</span> Dúvidas</p>
+      <p class="kicker rv"><span>07</span> Dúvidas</p>
       <h2 id="faq-t" class="rv d1">Antes de <em>reservar.</em></h2>
       <p class="sec-lead rv d2">Não achou sua dúvida? Pergunte direto para a Cleu.</p>
       <a class="link rv d2" data-wa="duvida" href="#reservar">Perguntar no WhatsApp <span aria-hidden="true">→</span></a>
     </div>
     <div class="acc">
       <details class="rv"><summary>Depilação na cera dói?</summary><p>Existe um incômodo rápido no momento da retirada, que costuma diminuir com as sessões, porque o pelo volta mais fino. A Cleu trabalha com calma e explica cada etapa.</p></details>
-      <details class="rv"><summary>Quanto tempo dura o resultado?</summary><p>Como o pelo sai pela raiz, a pele fica lisa por bem mais tempo do que com lâmina. O intervalo ideal entre sessões varia de pessoa para pessoa: a Cleu orienta no atendimento. [CONFIRMAR COM A CLEU O INTERVALO MÉDIO]</p></details>
-      <details class="rv"><summary>Que cera e materiais são usados?</summary><p>[CERA E MATERIAIS UTILIZADOS: tipo de cera, se é descartável, cuidados de higiene]</p></details>
+      <details class="rv"><summary>Quanto tempo dura o resultado?</summary><p>Como o pelo sai pela raiz, a pele fica lisa por bem mais tempo do que com lâmina. O intervalo ideal entre sessões varia de pessoa para pessoa: a Cleu orienta no atendimento.</p></details>
+      <!-- PENDENTE: <details class="rv"><summary>Que cera e materiais são usados?</summary><p>tipo de cera, se é descartável, cuidados de higiene</p></details> -->
       <details class="rv"><summary>Que cuidados tomar antes e depois?</summary><p>Antes, deixe o pelo crescer um pouco para a cera conseguir puxar pela raiz. Depois, evite sol forte, piscina e esfoliação nas primeiras 24 horas e mantenha a pele hidratada.</p></details>
       <details class="rv"><summary>Qual o horário de atendimento?</summary><p>De segunda a sábado, das 9h às 18h, sempre com hora marcada. Reserve pelo WhatsApp para garantir o seu horário.</p></details>
       <details class="rv"><summary>Atende homens?</summary><p>Não. O atendimento é exclusivo para mulheres, em um ambiente reservado.</p></details>
-      <details class="rv"><summary>Quais as formas de pagamento?</summary><p>[FORMAS DE PAGAMENTO ACEITAS]</p></details>
+      <!-- PENDENTE: <details class="rv"><summary>Quais as formas de pagamento?</summary><p>formas de pagamento aceitas</p></details> -->
     </div>
   </div>
 </section>
@@ -373,7 +373,7 @@
 <section class="book" id="reservar" aria-labelledby="book-t">
   <div class="wrap book-grid">
     <div class="book-form">
-      <p class="kicker rv"><span>09</span> Reserva</p>
+      <p class="kicker rv"><span>08</span> Reserva</p>
       <h2 id="book-t" class="rv d1">Seu horário, <em>reservado.</em></h2>
       <p class="sec-lead rv d2">Diga o melhor dia e horário. A mensagem segue pelo WhatsApp com os serviços que você marcou no menu.</p>
       <form id="f" class="rv d2" novalidate>
@@ -387,13 +387,13 @@
         <label class="hp" aria-hidden="true">Não preencha<input type="text" id="site" name="site" tabindex="-1" autocomplete="off"></label>
         <p class="err" id="err" role="alert"></p>
         <button class="btn" type="submit">Enviar pelo WhatsApp</button>
-        <p class="fine">Resposta em até [PRAZO DE RESPOSTA]. Seus dados não ficam salvos no site. <a href="privacidade.html">Política de Privacidade</a>.</p>
+        <p class="fine">Seus dados não ficam salvos no site. <a href="privacidade.html">Política de Privacidade</a>.</p>
       </form>
     </div>
 
     <aside class="book-info" aria-label="Informações de contato">
       <dl class="info">
-        <div><dt>Endereço</dt><dd>[ENDEREÇO COMPLETO] · Hidrolândia – GO</dd></div>
+        <div><dt>Endereço</dt><dd>Hidrolândia – GO</dd></div>
         <div><dt>Horário</dt><dd>Segunda a sábado, das 9h às 18h · com hora marcada</dd></div>
         <div><dt>WhatsApp</dt><dd><a id="tel" data-wa="geral" href="#reservar" target="_blank" rel="noopener noreferrer"></a></dd></div>
         <div><dt>Instagram</dt><dd><a class="ig-inline" data-ig href="#" target="_blank" rel="noopener noreferrer"><span class="ig3d" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#ig3d"/></svg></span>@cleu.rodrigues_</a></dd></div>
