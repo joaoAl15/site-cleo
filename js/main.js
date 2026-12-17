@@ -17,7 +17,7 @@
   var MENU = [
     { t: "Epilação na cera", i: [
       ["Buço", 30], ["Queixo", 16], ["Nariz", 25], ["Rosto", 60],
-      ["Axilas", 40], ["Braços completos", 56], ["Seios", 35], ["Entre seios", 16],
+      ["Axilas", 40], ["Braços completos", 56],
       ["Barriga", 42], ["Faixa", 15], ["Costas", 60], ["Virilha completa", 80],
       ["Lateral anal", 32], ["Nádegas", 45], ["Coxa", 58], ["Meia perna", 55],
       ["Perna completa", 75], ["Pé", 20]
